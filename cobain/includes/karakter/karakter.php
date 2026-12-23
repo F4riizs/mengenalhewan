@@ -4,7 +4,7 @@
    ---------------------------------------------------------------------
    - Semua hewan menghadap KIRI, viewBox 0 0 400 300, tanah di y≈284.
    - Bagian yang dianimasikan: <g data-p="nama" style="transform-origin:Xpx Ypx">.
-     Mesin animasi (assets/app.js) menggerakkannya lewat style.transform.
+     Mesin animasi (assets/js/app.js) menggerakkannya lewat style.transform.
    - $lod = 0 (gambar mini: tanpa helai bulu) | 1 (normal).
    - Id unik per gambar memakai penanda § (diganti saat render).
    ===================================================================== */
